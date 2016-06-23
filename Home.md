@@ -5,7 +5,13 @@
  3. Download Node JS 
  4. If you don't have package.json and node_module run 
 
-        git clone repository 
+        git clone https://github.com/~
         npm init 
+
+ 5. Install Karma 
+        npm install karma --save-dev
+
+
+
   
   
