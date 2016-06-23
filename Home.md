@@ -30,5 +30,20 @@
 
 
 https://www.sitepoint.com/testing-javascript-jasmine-travis-karma/ 
+
+# Mocha 
+
+1. Go to admin account 
+
+2. Make sure to have Node JS installed just like for Karma/Travis/Jasmin set up
+
+3. run 
+
+      npm config set strict-ssl false
+      sudo npm install mocha 
+
+4. run mocha 
+
+    
   
   
