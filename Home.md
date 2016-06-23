@@ -4,6 +4,7 @@
   ![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-23%20at%2010.17.53%20AM.png)
  3. Download Node JS 
  4. If you don't have package.json and node_module run 
+        git clone repository 
         npm init 
   
   
