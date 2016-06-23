@@ -18,8 +18,8 @@
 
      * If you have some certificate ERROR run the following to fix it 
        
-        npm install npm -g --ca=""
-        npm config set strict-ssl false
+            npm install npm -g --ca=""
+            npm config set strict-ssl false
 
 
  6. Install Karma plugins: karma-jasmin and karma-firefox
