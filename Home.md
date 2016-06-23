@@ -18,7 +18,7 @@
 
      * If you have some certificate ERROR run the following to fix it 
        
-            npm install npm -g --ca=""
+           
             npm config set strict-ssl false
 
 
