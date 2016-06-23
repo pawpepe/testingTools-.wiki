@@ -9,6 +9,7 @@
         npm init 
 
  5. Install Karma 
+
         npm install karma --save-dev
 
 
