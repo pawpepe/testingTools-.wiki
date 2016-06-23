@@ -39,8 +39,9 @@ https://www.sitepoint.com/testing-javascript-jasmine-travis-karma/
 
 3. run 
 
-      npm config set strict-ssl false
-      sudo npm install mocha 
+
+       npm config set strict-ssl false
+       sudo npm install mocha 
 
 4. run mocha 
 
