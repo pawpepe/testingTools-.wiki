@@ -42,6 +42,8 @@
 
     ![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2010.56.42%20AM.png)
 
+    * OBS: When it asks for the test directory, if you have not created one yet, you can still setup with a directory name that you will create. This is only an example. You can change the browser option for chrome, Safari, Opera, etc. You can also setup for a different framework like Mocha, nunit, node unit, and qunit. But, remember to install the plugins for them!
+
  7. Configure Travis by creating a .travis.yml 
 
     ![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2011.34.35%20AM.png)
