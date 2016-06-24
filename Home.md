@@ -1,6 +1,6 @@
 # Karma, Jasmine, Travis CI
 ## Note:
- I ran into some issues to install Karma,  Jasmine and Firefox plugins. I solved that by using ' sudo su ' . Be aware that Karma and the plugins installation has to be done inside of the repository you are working at. 
+ I ran into some issues to install Karma,  Jasmine and Firefox plugins. I solved that by using ' sudo su ' . Install Karma and it's plugins on your projects repository.
 
  1. sign up for Travis CI https://travis-ci.org/
 
@@ -33,13 +33,22 @@
 
         npm install karma-jasmine karma-firefox-launcher --save-dev
 
-6. run 
+6. create a file with your configurations by running the following command:
 
-        karma init my.conf.js 
+        node_modules/karma/bin/karma init my.conf.js 
 
-    * It will prompt with the following questions to set up your Karma: 
+    * It will prompt questions to set up your configurations that will be saved at my.conf.js file, example: 
 
  ![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2010.56.42%20AM.png)
+
+7. Configure Travis by creating a .travis.yml 
+
+![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2011.34.35%20AM.png)
+
+
+ 
+
+
 
 
 
