@@ -42,7 +42,7 @@
 
     ![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2010.56.42%20AM.png)
 
-  7. Configure Travis by creating a .travis.yml 
+ 7. Configure Travis by creating a .travis.yml 
 
     ![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2011.34.35%20AM.png)
 
