@@ -39,7 +39,7 @@
 
     * It will prompt with the following questions to set up your Karma: 
 
- ![alt tag]https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2010.56.42%20AM.png
+ ![alt tag](https://github.com/pawpepe/testingTools-/blob/master/Screen%20Shot%202016-06-24%20at%2010.56.42%20AM.png)
 
 
 
