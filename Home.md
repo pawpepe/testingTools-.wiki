@@ -88,7 +88,7 @@ https://www.sitepoint.com/testing-javascript-jasmine-travis-karma/
 
          mocha
 
-9. For test examples and more options, check out [the official Mocha documentation](https://mochajs.org/#getting-started). Also take a look at Mocha's awesome list of [test reporters](https://mochajs.org/#reporters) (especially the [JSON reporter](https://mochajs.org/#json)
+9. For test examples and more options, check out [the official Mocha documentation](https://mochajs.org/#getting-started). Also take a look at Mocha's awesome list of [test reporters](https://mochajs.org/#reporters) (especially the [JSON reporter](https://mochajs.org/#json))
 
 
 
