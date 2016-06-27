@@ -84,7 +84,7 @@ https://www.sitepoint.com/testing-javascript-jasmine-travis-karma/
 
 7. Make a directory named 'test'. This is where the tests for your application should live.
 
-8. To run tests, type:
+8. To run tests from the command line, type:
 
          mocha
 
